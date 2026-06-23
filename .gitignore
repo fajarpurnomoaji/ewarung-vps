@@ -1,0 +1,14 @@
+# Mengabaikan folder log dan cache bawaan CodeIgniter
+/writable/cache/*
+/writable/logs/*
+/writable/session/*
+/writable/debugbar/*
+
+# Mengabaikan file database SQLite (Agar data aman & tidak bentrok saat dideploy)
+/writable/*.db
+/writable/*.sqlite
+/*.db
+/*.sqlite
+
+# Mengabaikan file konfigurasi sensitif (.env)
+.env

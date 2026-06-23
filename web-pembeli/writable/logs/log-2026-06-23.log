@@ -1,0 +1,96 @@
+ERROR - 2026-06-23 00:12:49 --> Error connecting to the database: Error: Class "SQLite3" not found in /var/www/html/ewarung/web-pembeli/system/Database/SQLite3/Connection.php:111
+Stack trace:
+#0 /var/www/html/ewarung/web-pembeli/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#1 /var/www/html/ewarung/web-pembeli/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 /var/www/html/ewarung/web-pembeli/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 /var/www/html/ewarung/web-pembeli/system/Database/BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/html/ewarung/web-pembeli/system/Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+#5 /var/www/html/ewarung/web-pembeli/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 /var/www/html/ewarung/web-pembeli/app/Controllers/Home.php(15): CodeIgniter\BaseModel->findAll()
+#7 /var/www/html/ewarung/web-pembeli/system/CodeIgniter.php(974): App\Controllers\Home->index()
+#8 /var/www/html/ewarung/web-pembeli/system/CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#9 /var/www/html/ewarung/web-pembeli/system/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#10 /var/www/html/ewarung/web-pembeli/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /var/www/html/ewarung/web-pembeli/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /var/www/html/ewarung/web-pembeli/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+CRITICAL - 2026-06-23 00:12:49 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: Class "SQLite3" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query()
+ 4 SYSTEMPATH/Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 6 APPPATH/Controllers/Home.php(15): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH/CodeIgniter.php(974): App\Controllers\Home->index()
+ 8 SYSTEMPATH/CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+10 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-06-23 00:12:53 --> Error connecting to the database: Error: Class "SQLite3" not found in /var/www/html/ewarung/web-pembeli/system/Database/SQLite3/Connection.php:111
+Stack trace:
+#0 /var/www/html/ewarung/web-pembeli/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#1 /var/www/html/ewarung/web-pembeli/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 /var/www/html/ewarung/web-pembeli/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 /var/www/html/ewarung/web-pembeli/system/Database/BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/html/ewarung/web-pembeli/system/Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+#5 /var/www/html/ewarung/web-pembeli/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 /var/www/html/ewarung/web-pembeli/app/Controllers/Home.php(15): CodeIgniter\BaseModel->findAll()
+#7 /var/www/html/ewarung/web-pembeli/system/CodeIgniter.php(974): App\Controllers\Home->index()
+#8 /var/www/html/ewarung/web-pembeli/system/CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#9 /var/www/html/ewarung/web-pembeli/system/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#10 /var/www/html/ewarung/web-pembeli/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /var/www/html/ewarung/web-pembeli/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /var/www/html/ewarung/web-pembeli/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+CRITICAL - 2026-06-23 00:12:53 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: Class "SQLite3" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query()
+ 4 SYSTEMPATH/Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 6 APPPATH/Controllers/Home.php(15): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH/CodeIgniter.php(974): App\Controllers\Home->index()
+ 8 SYSTEMPATH/CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+10 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-06-23 00:23:15 --> Error connecting to the database: Error: Class "SQLite3" not found in /var/www/html/ewarung/web-pembeli/system/Database/SQLite3/Connection.php:111
+Stack trace:
+#0 /var/www/html/ewarung/web-pembeli/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#1 /var/www/html/ewarung/web-pembeli/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 /var/www/html/ewarung/web-pembeli/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 /var/www/html/ewarung/web-pembeli/system/Database/BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/html/ewarung/web-pembeli/system/Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+#5 /var/www/html/ewarung/web-pembeli/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 /var/www/html/ewarung/web-pembeli/app/Controllers/Home.php(15): CodeIgniter\BaseModel->findAll()
+#7 /var/www/html/ewarung/web-pembeli/system/CodeIgniter.php(974): App\Controllers\Home->index()
+#8 /var/www/html/ewarung/web-pembeli/system/CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#9 /var/www/html/ewarung/web-pembeli/system/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#10 /var/www/html/ewarung/web-pembeli/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /var/www/html/ewarung/web-pembeli/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /var/www/html/ewarung/web-pembeli/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+CRITICAL - 2026-06-23 00:23:15 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: Class "SQLite3" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query()
+ 4 SYSTEMPATH/Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 6 APPPATH/Controllers/Home.php(15): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH/CodeIgniter.php(974): App\Controllers\Home->index()
+ 8 SYSTEMPATH/CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+10 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
